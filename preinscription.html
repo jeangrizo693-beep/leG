@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Site vitrine de l'Institut Universitaire de Technologie de l'Université de Parakou." />
+  <title>Préinscription | IUT - Université de Parakou</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/iut.jpeg" alt="Logo illustratif de l'IUT" width="180" height="72" />
+      <span><strong>Institut Universitaire de Technologie</strong><small>Université de Parakou · Bénin</small></span>
+    </a>
+  </div>
+</header>
+<nav aria-label="Navigation principale"><div class="container"><ul><li><a href="index.html">Accueil</a></li><li><a href="presentation.html">L'IUT</a></li><li><a href="formations.html">Formations</a></li><li><a href="actualites.html">Actualités</a></li><li><a href="etudiants.html">Étudiants</a></li><li><a href="preinscription.html">Préinscription</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
+<main class="container">
+
+<h1>Demande de préinscription</h1>
+<form action="preinscription.php" method="post" enctype="multipart/form-data">
+<fieldset><legend>1. Identité</legend>
+<label for="nom">Nom *</label><input id="nom" name="nom" type="text" required />
+<label for="prenoms">Prénoms *</label><input id="prenoms" name="prenoms" type="text" required />
+<label for="naissance">Date de naissance *</label><input id="naissance" name="naissance" type="date" required />
+<span>Sexe *</span><label class="inline-label"><input type="radio" name="sexe" value="F" required /> Féminin</label><label class="inline-label"><input type="radio" name="sexe" value="M" /> Masculin</label>
+<label for="nationalite">Nationalité *</label><select id="nationalite" name="nationalite" required><option value="">Choisir</option><option>Béninoise</option><option>Autre nationalité</option></select>
+</fieldset>
+<fieldset><legend>2. Coordonnées</legend>
+<label for="email">Adresse e-mail *</label><input id="email" name="email" type="email" required />
+<label for="telephone">Téléphone *</label><input id="telephone" name="telephone" type="tel" pattern="[0-9+ ]{8,15}" placeholder="+229 00 00 00 00" required />
+<label for="ville">Ville *</label><input id="ville" name="ville" list="villes" required /><datalist id="villes"><option value="Parakou"></option><option value="Cotonou"></option><option value="Abomey-Calavi"></option><option value="Djougou"></option></datalist>
+</fieldset>
+<fieldset><legend>3. Parcours scolaire</legend>
+<label for="serie">Série du baccalauréat *</label><select id="serie" name="serie" required><option value="">Choisir</option><option>Série scientifique</option><option>G2</option><option>G3</option><option>Autre</option></select>
+<label for="annee">Année d'obtention *</label><input id="annee" name="annee" type="number" min="2000" max="2026" required />
+<span>Mention *</span><label class="inline-label"><input type="radio" name="mention" value="Passable" required /> Passable</label><label class="inline-label"><input type="radio" name="mention" value="Assez bien" /> Assez bien</label><label class="inline-label"><input type="radio" name="mention" value="Bien" /> Bien</label><label class="inline-label"><input type="radio" name="mention" value="Très bien" /> Très bien</label>
+</fieldset>
+<fieldset><legend>4. Choix de formation</legend>
+<label for="choix1">Filière souhaitée *</label><select id="choix1" name="choix1" required><option value="">Choisir une filière</option><optgroup label="Département Informatique"><option>Informatique de Gestion (IG)</option><option>Réseaux et Télécommunications (RT)</option></optgroup><optgroup label="Département Gestion"><option>Finance et Comptabilité (FC)</option><option>Gestion des Ressources Humaines (GRH)</option><option>Marketing et Action Commerciale (MAC)</option></optgroup><optgroup label="Département Génie industriel"><option>Génie Électrique (GE)</option></optgroup></select>
+<label for="choix2">Second choix</label><select id="choix2" name="choix2"><option value="">Aucun</option><option>Informatique de Gestion (IG)</option><option>Réseaux et Télécommunications (RT)</option><option>Finance et Comptabilité (FC)</option><option>Gestion des Ressources Humaines (GRH)</option><option>Marketing et Action Commerciale (MAC)</option><option>Génie Électrique (GE)</option></select>
+<label for="motivation">Motivation *</label><textarea id="motivation" name="motivation" rows="5" required></textarea>
+</fieldset>
+<fieldset><legend>5. Pièces jointes</legend>
+<label for="photo">Photo d'identité *</label><input id="photo" name="photo" type="file" accept="image/*" required />
+<label for="releve">Relevé du baccalauréat *</label><input id="releve" name="releve" type="file" accept=".pdf,image/*" required />
+</fieldset>
+<fieldset><legend>6. Certification</legend>
+<label><input type="checkbox" name="certification" value="oui" required /> Je certifie l'exactitude des informations fournies. *</label>
+</fieldset>
+<p>* Champs obligatoires.</p><div class="form-actions"><button type="submit">Envoyer la demande</button><button type="reset">Effacer le formulaire</button></div>
+</form>
+
+</main>
+<footer><div class="container footer-inner">
+  <div><strong>IUT - Université de Parakou</strong><p>Parakou, République du Bénin</p><p>Site pédagogique de démonstration</p></div>
+  <div><p><a href="formations.html">Nos formations</a> · <a href="preinscription.html">Préinscription</a> · <a href="contact.html">Contact</a></p>
+  <p>© 2026 - Projet INF1303</p></div>
+</div></footer>
+</body></html>

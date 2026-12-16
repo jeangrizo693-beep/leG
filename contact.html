@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Site vitrine de l'Institut Universitaire de Technologie de l'Université de Parakou." />
+  <title>Contact | IUT - Université de Parakou</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/iut.jpeg" alt="Logo illustratif de l'IUT" width="180" height="72" />
+      <span><strong>Institut Universitaire de Technologie</strong><small>Université de Parakou · Bénin</small></span>
+    </a>
+  </div>
+</header>
+<nav aria-label="Navigation principale"><div class="container"><ul><li><a href="index.html">Accueil</a></li><li><a href="presentation.html">L'IUT</a></li><li><a href="formations.html">Formations</a></li><li><a href="actualites.html">Actualités</a></li><li><a href="etudiants.html">Étudiants</a></li><li><a href="preinscription.html">Préinscription</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
+<main class="container">
+
+<h1>Contacter l'IUT</h1>
+<div class="two-columns"><section><h2>Coordonnées</h2>
+<address>Institut Universitaire de Technologie<br />Université de Parakou<br />Parakou, République du Bénin<br />
+E-mail : <a href="mailto:contact-iut@example.com">contact-iut@example.com</a><br />
+Téléphone : <a href="tel:+22900000000">+229 00 00 00 00</a></address>
+<h2>Horaires indicatifs des services</h2><div class="table-wrap"><table><caption>Accueil administratif</caption><thead><tr><th>Jour</th><th>Matin</th><th>Après-midi</th></tr></thead><tbody>
+<tr><td>Lundi – jeudi</td><td>08 h – 12 h</td><td>14 h – 17 h</td></tr><tr><td>Vendredi</td><td>08 h – 12 h</td><td>14 h – 16 h</td></tr><tr><td>Samedi – dimanche</td><td colspan="2">Fermé</td></tr></tbody></table></div>
+</section><section><h2>Plan d'accès</h2><figure><img src="images/add.jpg" alt="Schéma indicatif de localisation de l'Université de Parakou" /></figure></section></div>
+<h2>Formulaire de contact</h2>
+<form action="contact.php" method="post">
+<label for="c-nom">Nom *</label><input id="c-nom" name="nom" type="text" required />
+<label for="c-email">E-mail *</label><input id="c-email" name="email" type="email" required />
+<label for="objet">Objet *</label><select id="objet" name="objet" required><option value="">Choisir un objet</option><option>Renseignements sur les formations</option><option>Préinscription</option><option>Scolarité</option><option>Autre demande</option></select>
+<label for="message">Message *</label><textarea id="message" name="message" rows="6" required></textarea>
+<div class="form-actions"><button type="submit">Envoyer</button><button type="reset">Effacer</button></div>
+</form>
+
+</main>
+<footer><div class="container footer-inner">
+  <div><strong>IUT - Université de Parakou</strong><p>Parakou, République du Bénin</p><p>Site pédagogique de démonstration</p></div>
+  <div><p><a href="formations.html">Nos formations</a> · <a href="preinscription.html">Préinscription</a> · <a href="contact.html">Contact</a></p>
+  <p>© 2026 - Projet INF1303</p></div>
+</div></footer>
+</body></html>

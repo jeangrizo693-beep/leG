@@ -1,0 +1,156 @@
+
+/* =========================================================
+   PROJET INF1303 - Site vitrine de l'IUT de l'Université de Parakou
+   Feuille de style unique - HTML5 / CSS3
+   ========================================================= */
+
+/* 1. Réglages généraux */
+:root {
+  --bleu: #0757a6;
+  --bleu-fonce: #07345f;
+  --or: #e0b52d;
+  --fond: #f4f7fb;
+  --texte: #263445;
+  --blanc: #ffffff;
+  --gris: #e5ebf2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--texte);
+  background: var(--fond);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--bleu); }
+a:hover { color: var(--bleu-fonce); }
+.container { width: min(1120px, 92%); margin: 0 auto; }
+
+/* 2. En-tête et navigation commune */
+.site-header { background: var(--blanc); border-bottom: 4px solid var(--or); }
+.header-inner {
+  min-height: 88px; display: flex; align-items: center;
+  justify-content: space-between; gap: 1rem; padding: 1rem 0;
+}
+.brand { display: flex; align-items: center; gap: .85rem; text-decoration: none; color: var(--bleu-fonce); }
+.logo {
+  width: 58px; height: 58px; border-radius: 50%; display: grid;
+  place-items: center; color: white; background: var(--bleu);
+  border: 3px solid var(--or); font-weight: 800; font-size: 1.2rem;
+}
+.brand strong { display: block; font-size: 1.1rem; line-height: 1.25; }
+.brand small { display: block; color: #617287; }
+nav { position: sticky; top: 0; z-index: 20; background: var(--bleu-fonce); }
+nav ul {
+  list-style: none; margin: 0; padding: .35rem 0; display: flex;
+  justify-content: center; flex-wrap: wrap; gap: .2rem;
+}
+nav a {
+  display: block; padding: .65rem .85rem; border-radius: .35rem;
+  color: white; text-decoration: none; transition: background .25s, transform .25s;
+  font-weight: 600; font-size: .92rem;
+}
+nav a:hover, nav a:focus { background: var(--bleu); transform: translateY(-2px); }
+
+/* 3. Contenu, titres et bandeau */
+main { padding: 2rem 0 3rem; min-height: 65vh; }
+h1, h2, h3 { color: var(--bleu-fonce); line-height: 1.25; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); margin-top: 0; }
+h2 { margin-top: 2rem; border-left: 5px solid var(--or); padding-left: .7rem; }
+h3 { margin-bottom: .35rem; }
+.hero {
+  color: white; padding: clamp(2.5rem, 7vw, 5rem) 2rem; border-radius: .8rem;
+  background: linear-gradient(120deg, #07345f, #0875c9 70%, #1d91d0);
+  box-shadow: 0 12px 28px #07345f25;
+}
+.hero h1 { color: white; max-width: 780px; }
+.hero p { max-width: 720px; font-size: 1.1rem; }
+.button, button {
+  display: inline-block; border: 0; border-radius: .4rem; padding: .75rem 1.1rem;
+  background: var(--or); color: #172b40; font-weight: 700; text-decoration: none;
+  cursor: pointer;
+}
+.button:hover, button:hover { background: #f0ca58; color: #172b40; }
+.lead { font-size: 1.1rem; max-width: 850px; }
+
+/* 4. Cartes et grilles */
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+.card, .panel {
+  background: white; padding: 1.25rem; border-radius: .65rem;
+  box-shadow: 0 4px 18px #183a5b12; border: 1px solid var(--gris);
+}
+.card h3 { margin-top: 0; }
+.card .meta { color: #64748b; font-size: .9rem; }
+.two-columns { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; }
+.quick-links { padding-left: 1.2rem; }
+.quick-links li { margin: .65rem 0; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.stat { background: #e8f2fb; border-radius: .6rem; text-align: center; padding: 1rem; }
+.stat strong { display: block; color: var(--bleu); font-size: 1.8rem; }
+
+/* 5. Images et citations */
+figure { margin: 1.5rem 0; background: white; padding: .7rem; border-radius: .6rem; }
+figure img { display: block; width: 100%; max-height: 340px; object-fit: cover; border-radius: .35rem; }
+figcaption { color: #617287; font-size: .9rem; padding: .45rem .2rem 0; }
+blockquote { margin: 1.5rem 0; padding: 1rem 1.4rem; background: #fff8df; border-left: 5px solid var(--or); }
+
+/* 6. Tableaux */
+.table-wrap { overflow-x: auto; background: white; border-radius: .5rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; background: white; }
+caption { font-weight: 700; color: var(--bleu-fonce); padding: .65rem; text-align: left; }
+th, td { border: 1px solid #cbd5e1; padding: .65rem; text-align: left; }
+thead th { color: white; background: var(--bleu); }
+tbody tr:nth-child(even) { background: #f0f5fa; }
+tfoot { font-weight: 700; background: #e8f2fb; }
+
+/* 7. Formulaires */
+form { background: white; padding: 1.4rem; border-radius: .65rem; box-shadow: 0 4px 18px #183a5b12; }
+fieldset { border: 1px solid #cbd5e1; border-radius: .5rem; margin: 0 0 1.2rem; padding: 1rem; }
+legend { color: var(--bleu-fonce); font-weight: 700; padding: 0 .4rem; }
+label { display: block; font-weight: 600; margin: .65rem 0 .2rem; }
+input, select, textarea {
+  display: block; width: 100%; padding: .72rem; border: 1px solid #aab8c8;
+  border-radius: .35rem; font: inherit; background: white;
+}
+input[type="radio"], input[type="checkbox"] { display: inline-block; width: auto; margin-right: .35rem; }
+.inline-label { display: inline-block; margin-right: 1rem; font-weight: 400; }
+input:focus, select:focus, textarea:focus, button:focus, a:focus {
+  outline: 3px solid #e0b52d88; outline-offset: 2px;
+}
+input:invalid:not(:placeholder-shown) { border-color: #c0392b; }
+.form-actions { display: flex; gap: .8rem; flex-wrap: wrap; }
+.form-actions button[type="reset"] { background: #dce4ed; }
+
+/* 8. Pied de page */
+footer { background: #062b4e; color: white; padding: 1.8rem 0; }
+footer a { color: #f5d76e; }
+.footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+footer p { margin: .25rem 0; }
+.notice { padding: .8rem 1rem; border-left: 4px solid var(--or); background: #fff8df; border-radius: .3rem; }
+
+/* 9. Adaptation tablette et mobile */
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two-columns { grid-template-columns: 1fr; }
+  nav ul { justify-content: flex-start; }
+}
+@media (max-width: 600px) {
+  body { font-size: .96rem; }
+  .header-inner { align-items: flex-start; }
+  .brand small { max-width: 220px; }
+  nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  nav a { text-align: center; padding: .55rem .35rem; }
+  .grid, .stats { grid-template-columns: 1fr; }
+  main { padding-top: 1.2rem; }
+  .hero { padding: 2rem 1.2rem; }
+  form { padding: 1rem; }
+  th, td { padding: .45rem; }
+}
+@media print {
+  nav, .button, form { display: none; }
+  body { background: white; color: black; }
+  .card, .panel { box-shadow: none; }
+}
